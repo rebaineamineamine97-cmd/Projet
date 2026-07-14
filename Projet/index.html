@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./asset/css/style.css">
+
+</head>
+
+<body>
+    <header>
+        <!--je sais pas pourqio il ne reconnait pas le logo -->
+        <h1 class="gras"> � LE Carnet Gourmand</h1>
+        <small class="pad-left">Avis des lecteurs</small>
+    </header>
+    <main>
+        <section class="carte">
+            <div>
+                <div>
+                    <h2 class="gras">Pates cremeuses au citron</h2>
+                    <small>Laissez votre avis sur cette recette grace au formulaire ci-contre</small>
+                </div>
+                <div class="recette">
+                    <h3 class="gras">Ingredients</h3>
+
+                    <ul>
+                        <li>Pates</li>
+                        <li>Creme</li>
+                        <li>Citron</li>
+                        <li>Parmesan</li>
+                    </ul>
+                    <h3 class="gras">Preparation</h3>
+                    <ol>
+                        <li>Cuire les pates.</li>
+                        <li>Melanger la careme et le citron.</li>
+                        <li>Ajouter le Parmesan</li>
+                    </ol>
+
+
+                </div>
+        </section>
+        <section class="commentaire">
+
+            <h3 class="gras">Liasser un commentaire</h3>
+            <h4 class="gras">Votre nom</h4>
+
+            <form action="#" method="post">
+                <input type="text" id="username" placeholder="Ex: Lea" minlength="2" class="champ">
+                <small>Minimum 2 caracteres</small>
+
+                <h4 class="gras">Votre commentaire</h4>
+
+                <textarea name="comment" id="comment-text" minlength="10" class="champ" rows="5"
+                    placeholder="Votre avis sur la recette..."></textarea>
+                <small>Minimum 10 caracteres</small>
+
+                <input type="submit" value="Publier" class="bouton">
+            </form>
+
+
+
+            <div class="errorName-box"></div>
+
+
+            <h3>Commentaires</h3>
+
+        <!-- j'ai le meme probleme avec le logo pour bouton supprimer-->
+            <div class="avis"> </div>
+
+
+            <div class="avis"> </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <small> Devoir Javascript-Frontend</small>
+    </footer>
+
+
+    <script src="asset/js/script.js"></script>
+</body>
+
+</html>

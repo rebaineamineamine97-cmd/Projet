@@ -1,0 +1,147 @@
+
+
+
+
+
+
+body{
+     background-color: #f6f7fb;
+   max-width: 1050px;
+margin: 0 auto;
+    
+    padding-left: 16px;
+    padding-right: 16px;
+    
+    box-sizing: border-box;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color:#111827 ;
+
+
+}
+
+    
+main{
+  display:grid;
+  grid-template-columns: 1fr 0.5fr;
+  column-gap: 30px;
+margin: 20px;
+}
+
+
+    header{
+    border-bottom: 1px solid #e5e7eb;
+    }
+
+
+   footer{
+        border-top: 1px solid #e5e7eb;
+        padding-left: 438px;
+        padding-right: 438px;  
+    }
+    
+
+.gras{
+    font-weight: bold;
+   
+}
+
+    .pad-left{
+      padding-left: 35px;
+    }
+    small{
+        color: #6b7280;
+   
+     padding-bottom: 12px;
+        
+    }
+ 
+    .carte{
+    
+        
+        border-radius: 16px;
+        padding: 16px;
+        border: 1px solid #e5e7eb;
+        background-color: #ffffff;
+    }
+    .commentaire{
+       
+        
+     
+       padding:  10px 12px;
+       border-radius: 12px;
+        background-color: #ffffff;
+        border: 1px solid #e5e7eb;
+        width: 100%;
+        
+      
+    }
+    .commentaire small { display: block;}
+
+    .recette{
+        margin: 5px;
+        background-color: #fafafa;
+        border: 1px solid #e5e7eb;
+        border-radius: 12px;
+        padding: 14px;
+
+    }
+    .bouton{
+        padding: 10px 14px;
+        border-radius: 10px;
+        background-color: #2563eb;
+        color: #ffffff; 
+       
+margin: 5px;
+box-sizing: border-box;
+     width: 100%;
+    
+}
+        
+    .champ{
+        margin: 5px;
+        padding: 10px 12px;
+        border-radius: 12px;
+        box-sizing: border-box;
+     width: 100%;
+    }
+ 
+
+
+ .avis{ 
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    margin-top: 12px;
+    box-sizing: border-box;
+     width: 100%;
+
+    
+ }
+ .errorName-box {
+    color: #dc2626;
+    background-color: #fee2e2;
+    border:  1px solid ;
+    border-radius: 12px;
+    padding: 5px;
+    
+    
+ }
+ 
+ .delete{
+    color:  #dc2626;
+    border:0px;
+    background-color: #ffffff;
+ }
+
+@media screen and (max-width: 900px) { main{
+   display: grid;
+   grid-template-columns: 1fr !important;
+    
+}
+
+       
+}
+
+
+   
